@@ -41,6 +41,8 @@ Rosenberg, M. D., & **Finn, E. S.** (2022). How to establish robust brain–beha
 
 **Varrier, R. S.**, **Su, Z.**, **Liang, Q.**, **Benson, T. G.**, **Jolly, E.**, & **Finn, E. S.**. Shared and individual tuning curves for social perception. *Open Mind*, *10*, 567-593. [[pdf]](https://thefinnlab.github.io/files/Varrier_Finn_OPMI2026.pdf)
 
+Burger, K. S., Shearrer, G. E., Papantoni, A., Sadler, J. R., Mumford, J., Small, D. M., Poldrack, R. A., & **Finn, E. S.** (2026). Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation. *Cell Metabolism*. [[pdf]](https://thefinnlab.github.io/files/Burger_Finn_CellMetabolism2026.pdf)
+
 Horien, C., Mandino, F., Greene, A. S., Shen, X., Powell, K., Vernetti, A., O’Connor, D., Adkinson, B. D., Tejavibulya, L., McPartland, J. C., Volkmar, F. R., Chun, M., Chawarska, K., Lake, E. M. R., Rosenberg, M. D., Satterthwaite, T., Scheinost, D., **Finn, E. S.**, & Constable, R. T. (2026). Optimizing functional connectivity scanning conditions for predicting autistic traits. *Nature Mental Health*, *4*(5), 792–805. [[pdf]](https://thefinnlab.github.io/files/Horien_Finn_NMH2026.pdf)
 
 Yair, N., Madar, A., Tik, N., Zalmenson, T., Azriel, O., Shamai-Leshem, D., Alon, Y., Tatsa-Laur, L., Ben-Yehuda, A., Pine, S. D., Bliese, D. P., Bernstein-Eliav, M., **Finn, E. S.**, Bar-Haim, Y., & Tavor, I. (2026). Experience-dependent changes in functional connectome fingerprinting. *Nature Communications*, *17*(1), 10034. [[pdf]](https://thefinnlab.github.io/files/Yair_etal_NatureComms2026.pdf)
