@@ -5,6 +5,9 @@ permalink: /updates/
 author_profile: true
 ---
 
+## **December 2026**
+- Postdoc Dr. Qi Liang, the *psyanim* team, & Dr. Emily Finn publish a paper in PNAS!
+
 ## **November 2026**
 - PhD student Kathryn O'Nell & Dr. Emily Finn publish a paper in Science Advances!
 
