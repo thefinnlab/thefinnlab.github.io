@@ -10,6 +10,7 @@ author_profile: true
 
 ## **November 2026**
 - PhD student Kathryn O'Nell & Dr. Emily Finn publish a paper in Science Advances!
+- Undergraduate RA Kalina Duncheva presents a poster at SfN!
 
 ## **September 2026**
 - The FINN Lab welcomes visiting PhD student, Jiun Choi!
