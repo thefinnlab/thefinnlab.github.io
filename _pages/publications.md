@@ -33,6 +33,7 @@ Rosenberg, M. D., & **Finn, E. S.** (2022). How to establish robust brain–beha
 **Botch, T. L.**, & **Finn, E. S.** (2026). Sensory context improves language prediction in humans and LLMs. *Proceedings of the National Academy of Sciences*, *123*(35), e2600317123. [[pdf]](https://thefinnlab.github.io/files/Botch_Finn_PNAS2026.pdf)
 
 **Liang, Q.**, **Su, Z.**, **Varrier, R. S.**, **Jolly, E.**, & **Finn, E. S.** (2026). Agency boosts sensitivity to social interactions through active information seeking. *Proceedings of the National Academy of Sciences*, *123*(50), e2538054123. [[pdf]](https://thefinnlab.github.io/files/Liang_Finn_PNAS2026.pdf)
+<br>Part of a Special Feature: [Computational Approaches to Perceiving and Interpreting Social Motion](https://www.pnas.org/topic/588)
 
 **O'Nell, K. C.**, Sanchez, K. L., & **Finn, E. S.** (2026). Pink noise in dyads’ semantic similarity trajectories predicts conversation enjoyment. *Science Advances*, *12*(45), eaeb2684. [[pdf]](https://thefinnlab.github.io/files/ONell_Finn_SciAdv2026.pdf)
 <br>Press coverage: [The Guardian](https://www.theguardian.com/science/2026/nov/06/better-conversation-study-pink-noise), [Dartmouth News](https://home.dartmouth.edu/news/2026/11/pink-noise-can-help-revitalize-enjoyable-conversation)
